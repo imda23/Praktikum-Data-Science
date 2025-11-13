@@ -1,0 +1,101 @@
+NPM,Nama,Jenis Kelamin,Umur,Jurusan,IPK
+2310010001,Mahasiswa_1,Laki-laki,23,Hukum,3.86
+2310010002,Mahasiswa_2,Laki-laki,19,Sistem Informasi,3.32
+2310010003,Mahasiswa_3,Perempuan,23,Sistem Informasi,3.95
+2310010004,Mahasiswa_4,Perempuan,22,Manajemen,3.0
+2310010005,Mahasiswa_5,Perempuan,19,Teknik Informatika,3.45
+2310010006,Mahasiswa_6,Laki-laki,21,Manajemen,2.98
+2310010007,Mahasiswa_7,Perempuan,21,Manajemen,2.54
+2310010008,Mahasiswa_8,Laki-laki,24,Hukum,3.91
+2310010009,Mahasiswa_9,Perempuan,18,Manajemen,3.84
+2310010010,Mahasiswa_10,Perempuan,20,Manajemen,3.58
+2310010011,Mahasiswa_11,Laki-laki,23,Akuntansi,3.05
+2310010012,Mahasiswa_12,Perempuan,18,Akuntansi,2.56
+2310010013,Mahasiswa_13,Laki-laki,24,Hukum,3.82
+2310010014,Mahasiswa_14,Perempuan,19,Manajemen,3.88
+2310010015,Mahasiswa_15,Laki-laki,23,Sistem Informasi,3.32
+2310010016,Mahasiswa_16,Laki-laki,21,Manajemen,3.97
+2310010017,Mahasiswa_17,Laki-laki,24,Hukum,3.42
+2310010018,Mahasiswa_18,Perempuan,21,Teknik Informatika,3.96
+2310010019,Mahasiswa_19,Perempuan,20,Manajemen,3.13
+2310010020,Mahasiswa_20,Perempuan,24,Manajemen,3.78
+2310010021,Mahasiswa_21,Laki-laki,20,Akuntansi,3.11
+2310010022,Mahasiswa_22,Perempuan,22,Sistem Informasi,3.07
+2310010023,Mahasiswa_23,Laki-laki,19,Sistem Informasi,3.76
+2310010024,Mahasiswa_24,Perempuan,22,Hukum,3.36
+2310010025,Mahasiswa_25,Perempuan,20,Sistem Informasi,2.6
+2310010026,Mahasiswa_26,Perempuan,21,Akuntansi,3.22
+2310010027,Mahasiswa_27,Laki-laki,20,Hukum,3.55
+2310010028,Mahasiswa_28,Laki-laki,19,Akuntansi,3.74
+2310010029,Mahasiswa_29,Laki-laki,22,Manajemen,3.81
+2310010030,Mahasiswa_30,Perempuan,21,Manajemen,3.03
+2310010031,Mahasiswa_31,Laki-laki,24,Teknik Informatika,2.86
+2310010032,Mahasiswa_32,Perempuan,18,Teknik Informatika,2.69
+2310010033,Mahasiswa_33,Perempuan,24,Teknik Informatika,3.34
+2310010034,Mahasiswa_34,Laki-laki,19,Teknik Informatika,3.73
+2310010035,Mahasiswa_35,Laki-laki,21,Hukum,3.22
+2310010036,Mahasiswa_36,Perempuan,23,Hukum,2.98
+2310010037,Mahasiswa_37,Perempuan,20,Sistem Informasi,3.69
+2310010038,Mahasiswa_38,Laki-laki,22,Akuntansi,2.95
+2310010039,Mahasiswa_39,Perempuan,19,Hukum,3.05
+2310010040,Mahasiswa_40,Laki-laki,23,Akuntansi,2.87
+2310010041,Mahasiswa_41,Perempuan,24,Teknik Informatika,2.68
+2310010042,Mahasiswa_42,Laki-laki,24,Teknik Informatika,3.62
+2310010043,Mahasiswa_43,Perempuan,21,Hukum,2.82
+2310010044,Mahasiswa_44,Perempuan,18,Akuntansi,2.52
+2310010045,Mahasiswa_45,Laki-laki,22,Teknik Informatika,3.24
+2310010046,Mahasiswa_46,Perempuan,21,Teknik Informatika,3.47
+2310010047,Mahasiswa_47,Perempuan,18,Manajemen,3.65
+2310010048,Mahasiswa_48,Perempuan,22,Sistem Informasi,3.92
+2310010049,Mahasiswa_49,Perempuan,23,Sistem Informasi,3.52
+2310010050,Mahasiswa_50,Laki-laki,20,Manajemen,3.34
+2310010051,Mahasiswa_51,Perempuan,22,Teknik Informatika,2.72
+2310010052,Mahasiswa_52,Perempuan,24,Manajemen,3.78
+2310010053,Mahasiswa_53,Perempuan,19,Manajemen,2.73
+2310010054,Mahasiswa_54,Perempuan,23,Hukum,3.91
+2310010055,Mahasiswa_55,Laki-laki,23,Manajemen,3.38
+2310010056,Mahasiswa_56,Perempuan,18,Teknik Informatika,3.1
+2310010057,Mahasiswa_57,Laki-laki,23,Akuntansi,3.05
+2310010058,Mahasiswa_58,Perempuan,19,Akuntansi,3.93
+2310010059,Mahasiswa_59,Laki-laki,22,Sistem Informasi,3.39
+2310010060,Mahasiswa_60,Perempuan,22,Manajemen,3.21
+2310010061,Mahasiswa_61,Laki-laki,22,Akuntansi,3.47
+2310010062,Mahasiswa_62,Perempuan,23,Akuntansi,3.18
+2310010063,Mahasiswa_63,Perempuan,21,Sistem Informasi,2.78
+2310010064,Mahasiswa_64,Laki-laki,22,Akuntansi,3.71
+2310010065,Mahasiswa_65,Perempuan,19,Manajemen,3.98
+2310010066,Mahasiswa_66,Laki-laki,20,Hukum,3.49
+2310010067,Mahasiswa_67,Perempuan,21,Sistem Informasi,2.96
+2310010068,Mahasiswa_68,Perempuan,22,Manajemen,3.69
+2310010069,Mahasiswa_69,Perempuan,18,Akuntansi,2.86
+2310010070,Mahasiswa_70,Laki-laki,22,Teknik Informatika,3.98
+2310010071,Mahasiswa_71,Laki-laki,24,Sistem Informasi,3.18
+2310010072,Mahasiswa_72,Laki-laki,22,Akuntansi,2.84
+2310010073,Mahasiswa_73,Laki-laki,24,Sistem Informasi,3.78
+2310010074,Mahasiswa_74,Laki-laki,19,Manajemen,3.48
+2310010075,Mahasiswa_75,Laki-laki,21,Manajemen,3.71
+2310010076,Mahasiswa_76,Laki-laki,24,Teknik Informatika,3.39
+2310010077,Mahasiswa_77,Perempuan,22,Manajemen,3.87
+2310010078,Mahasiswa_78,Laki-laki,19,Manajemen,3.2
+2310010079,Mahasiswa_79,Laki-laki,22,Akuntansi,3.53
+2310010080,Mahasiswa_80,Laki-laki,18,Teknik Informatika,3.16
+2310010081,Mahasiswa_81,Perempuan,24,Manajemen,2.57
+2310010082,Mahasiswa_82,Laki-laki,22,Manajemen,3.25
+2310010083,Mahasiswa_83,Laki-laki,22,Akuntansi,2.9
+2310010084,Mahasiswa_84,Laki-laki,24,Akuntansi,3.37
+2310010085,Mahasiswa_85,Perempuan,24,Akuntansi,3.61
+2310010086,Mahasiswa_86,Perempuan,21,Teknik Informatika,2.93
+2310010087,Mahasiswa_87,Laki-laki,24,Manajemen,3.8
+2310010088,Mahasiswa_88,Perempuan,18,Hukum,2.51
+2310010089,Mahasiswa_89,Laki-laki,18,Hukum,3.32
+2310010090,Mahasiswa_90,Laki-laki,20,Hukum,3.16
+2310010091,Mahasiswa_91,Perempuan,19,Hukum,3.64
+2310010092,Mahasiswa_92,Perempuan,18,Hukum,2.59
+2310010093,Mahasiswa_93,Laki-laki,22,Sistem Informasi,3.28
+2310010094,Mahasiswa_94,Laki-laki,22,Akuntansi,3.41
+2310010095,Mahasiswa_95,Perempuan,22,Teknik Informatika,2.66
+2310010096,Mahasiswa_96,Perempuan,21,Manajemen,2.59
+2310010097,Mahasiswa_97,Laki-laki,19,Teknik Informatika,3.91
+2310010098,Mahasiswa_98,Laki-laki,19,Manajemen,3.66
+2310010099,Mahasiswa_99,Laki-laki,24,Manajemen,3.05
+2310010100,Mahasiswa_100,Perempuan,21,Sistem Informasi,3.19
